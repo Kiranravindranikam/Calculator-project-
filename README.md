@@ -1,0 +1,8 @@
+"# Calculator Project (Tkinter)" 
+"A simple calculator built using Python Tkinter." 
+"## ?? How to Run" 
+"1. Clone this repository" 
+"2. Run the following command:" 
+"   ```bash" 
+"   python calculator.py" 
+"   ```" 
